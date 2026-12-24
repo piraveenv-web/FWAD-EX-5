@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading"><p class="eyebrow">FRESH FROM OUR KITCHEN</p><h1>Our Menu</h1><p>Choose your favourite dish.</p></section>
+<section class="food-grid">
+{% for food in foods %}
+    <article class="food-card">
+        <img src="{{ food.image }}" alt="{{ food.name }}">
+        <div class="food-info"><h3>{{ food.name }}</h3><p>{{ food.desc }}</p><strong>{{ food.price }}</strong></div>
+    </article>
+{% endfor %}
+</section>
+{% endblock %}

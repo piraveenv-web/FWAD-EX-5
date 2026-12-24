@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#fffaf3;color:#29231f;line-height:1.6}
+.topbar{min-height:76px;padding:14px 7%;display:flex;align-items:center;justify-content:space-between;background:#24150f;color:white}
+.logo{font-size:23px;font-weight:800;letter-spacing:2px;color:#fff;text-decoration:none}
+.logo span{color:#f2a541}
+nav{display:flex;gap:25px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+nav a:hover{color:#f2a541}
+.hero{min-height:520px;display:flex;align-items:center;padding:70px 10%;color:white;background:linear-gradient(90deg,rgba(25,15,10,.88),rgba(25,15,10,.25)),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600') center/cover}
+.hero-content{max-width:570px}.eyebrow{color:#c56a24;font-weight:800;letter-spacing:2px;font-size:12px}
+.hero .eyebrow{color:#ffc16b}.hero h1{font-size:clamp(42px,7vw,68px);line-height:1.08;margin:16px 0}.hero h1 span{color:#f2a541}.hero-content>p:not(.eyebrow){font-size:18px;margin-bottom:28px}
+.btn{display:inline-block;background:#c56a24;color:white;padding:13px 24px;text-decoration:none;font-weight:bold;border-radius:4px}
+.btn:hover{background:#a94f17}
+.intro{text-align:center;max-width:720px;margin:65px auto;padding:0 22px}.intro h2{font-size:34px;margin:8px 0 14px}
+.page-heading{text-align:center;padding:55px 20px 30px}.page-heading h1{font-size:42px;margin:5px 0}.page-heading>p:last-child{color:#75685f}
+.food-grid,.team-grid{max-width:1120px;margin:15px auto 70px;padding:0 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.food-card,.team-card,.contact-card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 5px 20px rgba(50,30,15,.09)}
+.food-card img{width:100%;height:190px;object-fit:cover;display:block}.food-info{padding:17px}.food-info h3{font-size:19px}.food-info p{color:#75685f;font-size:14px;margin:5px 0 10px}.food-info strong{color:#b85b1d}
+.team-card{text-align:center;padding-bottom:20px}.team-card img{width:100%;height:240px;object-fit:cover}.team-card h3{margin-top:12px}.team-card p{color:#b85b1d}
+.contact-card{max-width:900px;margin:15px auto 75px;padding:35px;display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-card h2{color:#b85b1d;margin-bottom:12px}.contact-card p{margin:8px 0}
+footer{text-align:center;background:#24150f;color:#eee;padding:22px;font-size:14px}
+@media(max-width:760px){.topbar{flex-direction:column;gap:12px}nav{justify-content:center;gap:14px}.food-grid,.team-grid{grid-template-columns:repeat(2,1fr)}.contact-card{margin:15px 18px 50px;grid-template-columns:1fr}}
+@media(max-width:480px){.food-grid,.team-grid{grid-template-columns:1fr}.hero{min-height:440px;padding:45px 8%}}

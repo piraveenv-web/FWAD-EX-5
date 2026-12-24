@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading"><p class="eyebrow">THE PEOPLE BEHIND THE EXPERIENCE</p><h1>Our Administration</h1><p>Meet our dedicated team.</p></section>
+<section class="team-grid">
+{% for person in team %}
+    <article class="team-card">
+        <img src="{{ person.photo }}" alt="{{ person.name }}">
+        <h3>{{ person.name }}</h3><p>{{ person.role }}</p>
+    </article>
+{% endfor %}
+</section>
+{% endblock %}
